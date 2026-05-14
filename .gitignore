@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+competitor_prices.csv
+.DS_Store
